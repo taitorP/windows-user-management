@@ -16,7 +16,7 @@ The goal is to simulate common IT Support scenarios
 and document the resolution process.
 
 ## Lab Environment
-- Operating System: Windows 11
+- Operating System: Windows 11 (Italian language)
 - Environment: Personal computer / Virtual Machine
 - Account Type: Local Windows Account
 
