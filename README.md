@@ -1,7 +1,5 @@
 # Windows User Management – Help Desk Labs
 
-# Windows User Management – Help Desk Labs
-
 ## Overview
 This repository contains practical Windows Help Desk
 labs focused on user account management and troubleshooting.
