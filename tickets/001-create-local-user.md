@@ -145,12 +145,12 @@ Furthermore, if we take a look at the Accounts settings, we will notice that the
   title="Local account's Accounts settings"
   width="600">
 
-This confirms that the account we have created is of standard type, since the creation of new accounts on the system is a privilege reserved to the administrator.
+This provides an additional indication that the account has standard permissions.
 
 ## Step 5 - Check if the user is actually standard
 
 We have found some evidence that the newly created user is a `Standard user`, let's now find the definitive proof that that is actually the case.
-For this task we will need to open `Windows Powershell`.
+For this task we will need to open `Windows PowerShell`.
 
 Our goal is checking whether the user `Mattia Frilli` belongs to the local group of `Administrators`.
 
@@ -171,7 +171,7 @@ Utente      LAPTOP-MRH9GNFL\Pasquale      MicrosoftAccount
 
 - Local account successfully created.
 - Account type verified as Standard User.
-- Administrative privileges not assigned.
+- No membership in the local Administrators group found.
 - Successful sign-in with the new account confirmed.
 
 ## Notes
