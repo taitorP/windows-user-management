@@ -59,8 +59,6 @@ First we enter the name of the new user in the `Who's going to use this PC?` (Ch
 
 Now we choose a password for the new user, entering it once in the `Enter password` (Utilizzare una password sicura) space and then again just underneath.
 
-(A randomly generated password was used for this educational lab, the password is not included in this documentation for security reasons)
-
 <img src="../screenshots/account-pass.png"
   alt="New local account creation screen asking to make it secure, an arrow points to the spaces to fill with the user's password, to be entered twice, underneath."
   title="New local account user password"
@@ -175,3 +173,7 @@ Utente      LAPTOP-MRH9GNFL\Pasquale      MicrosoftAccount
 - Account type verified as Standard User.
 - Administrative privileges not assigned.
 - Successful sign-in with the new account confirmed.
+
+## Notes
+
+A randomly generated password was used for this educational lab. The password is not included in this documentation for security reasons.
