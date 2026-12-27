@@ -12,6 +12,8 @@ and document the resolution process.
 - Environment: Personal computer / Virtual Machine
 - Account Type: Local Windows Account
 
+The screenshots show the Italian version of Windows 11. English UI labels are provided throughout this guide, with their Italian equivalents in parentheses where needed.
+
 ## Labs
 
 ### Ticket #001 – Create a Local Standard User
