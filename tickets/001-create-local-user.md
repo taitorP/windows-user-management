@@ -11,16 +11,16 @@ The account must:
 
 The password is generated specifically for this lab.
 
-## Step 1 - Navigate to "Other users" (Altri utenti in ITA)
+## Step 1 - Navigate to "Other users" (Altri utenti)
 
-We find our way to `Settings` (Impostazioni in ITA) and click on the `Accounts` (Account in ITA) tab in sidebar.
+We find our way to `Settings` (Impostazioni) and click on the `Accounts` (Account) tab in sidebar.
 
 <img src="../screenshots/accounts-settings.png"
   alt="Windows 11 Settings showing the Accounts tab in the sidebar."
   title="Accounts tab in the sidebar"
   width="250">
 
-We'll see a set of settings, we click on the `Other users` (Altri utenti in ITA) setting.
+We'll see a set of settings, we click on the `Other users` (Altri utenti) setting.
 
 <img src="../screenshots/other-users.png"
   alt="List of Accounts settings, an arrow points to the Other users setting."
@@ -29,35 +29,35 @@ We'll see a set of settings, we click on the `Other users` (Altri utenti in ITA)
 
 ## Step 2 - Add a new account to the system
 
-Inside the Other users setting, we click on `Add account` (Aggiungi account in ITA) to enter the account creation window.
+Inside the Other users setting, we click on `Add account` (Aggiungi account) to enter the account creation window.
 
 <img src="../screenshots/add-account.png"
   alt="Other users screen, an arrow points to the Add account button."
   title="Other users screen"
   width="700">
 
-A new window will open, since we are creating a new user without a pre-existing Microsoft account, we will click on `I don't have this person's sign-in information` (Non ho le informazioni di accesso di questa persona in ITA) to continue.
+A new window will open, since we are creating a new user without a pre-existing Microsoft account, we will click on `I don't have this person's sign-in information` (Non ho le informazioni di accesso di questa persona) to continue.
 
 <img src="../screenshots/no-sign-in-info.png"
   alt="New open window asking for a Microsoft account credentials, an arrow points to the I don't have this person's sign-in information button."
   title="Microsoft account sign-in info"
   width="600">
 
-We are asked to create a new Microsoft account, we decline by clicking on `Add a user without a Microsoft account` (Aggiungi un utente senza account Microsoft in ITA).
+We are asked to create a new Microsoft account, we decline by clicking on `Add a user without a Microsoft account` (Aggiungi un utente senza account Microsoft).
 
 <img src="../screenshots/no-microsoft-account.png"
   alt="New Microsoft account creation screen prompting for an email, an arrow points to Add a user without a Microsoft account."
   title="New Microsoft account creation prompt"
   width="600">
 
-First we enter the name of the new user in the `Who's going to use this PC?` (Chi userà questo PC? in ITA) space, in our case `Mattia Frilli`.
+First we enter the name of the new user in the `Who's going to use this PC?` (Chi userà questo PC?) space, in our case `Mattia Frilli`.
 
 <img src="../screenshots/account-name.png"
   alt="New local account creation screen asking who's going to use this PC, an arrow points to the space to fill with the user name underneath."
   title="New local account user name"
   width="600">
 
-Now we choose a password for the new user, entering it once in the `Enter password` (Utilizzare una password sicura in ITA) space and then again just underneath.
+Now we choose a password for the new user, entering it once in the `Enter password` (Utilizzare una password sicura) space and then again just underneath.
 
 (A randomly generated password was used for this educational lab, the password is not included in this documentation for security reasons)
 
@@ -66,7 +66,7 @@ Now we choose a password for the new user, entering it once in the `Enter passwo
   title="New local account user password"
   width="600">
 
-Finally, scrolling down, we find the `In case you forget your password` (Se si dimentica la password in ITA) section, where we will need to choose three different security questions from a list and their respective answers to access the account in case the user forgets their password.
+Finally, scrolling down, we find the `In case you forget your password` (Se si dimentica la password) section, where we will need to choose three different security questions from a list and their respective answers to access the account in case the user forgets their password.
 
 <img src="../screenshots/security-questions.png"
   alt="New local account creation screen wondering if in case you forget your password, a rectangle highlights a section with three pairs of boxes, each pair has one box asking to pick a security question and one box to fill to the answer to the chosen question."
@@ -80,7 +80,7 @@ Finally, scrolling down, we find the `In case you forget your password` (Se si d
 
 It's mandatory to make a choice for all three questions with their respective answers.
 
-Clicking on `Next` (Avanti in ITA) completes the creation procedure.
+Clicking on `Next` (Avanti) completes the creation procedure.
 
 ## Step 3 - Check if the creation has been successful
 
@@ -93,14 +93,14 @@ If the creation has been successful, under the `Add account` button we should se
   title="New account created"
   width="700">
 
-We have been asked to create a Standard User, to check if our new user is of standard type, let's click anywhere on the new account tab we have just checked and click on `Change account type` (Cambia tipo di account in ITA).
+We have been asked to create a Standard User, to check if our new user is of standard type, let's click anywhere on the new account tab we have just checked and click on `Change account type` (Cambia tipo di account).
 
 <img src="../screenshots/change-type-of-account.png"
   alt="Other users screen after clicking on the new user tab, an arrow points to the Change account type button."
   title="Change type of account"
   width="700">
 
-A new window will open displaying the selected account and the type of user, in this case `Standard user` (Utente standard in ITA) as requested.
+A new window will open displaying the selected account and the type of user, in this case `Standard user` (Utente standard) as requested.
 
 <img src="../screenshots/standard-user.png"
   alt="New change type of account window displaying the selected account with their name and, as pointed to by the arrow, the type of account, standard in this case."
@@ -116,12 +116,12 @@ Let's login to the newly created account, first we need to sign out from our cur
   title="Start menu"
   width="700">
 
-A window opens, let's click on `Sign out` (Disconnetti in ITA) to get to Windows's login screen.
+A window opens, let's click on `Sign out` (Disconnetti) to get to Windows's login screen.
 
 We should now see, in the bottom left corner, our current account and the newly created account. Let's click on the new account to reach the login screen. After entering our previously selected password, we should get our first sign-in setup. Getting past that, we find ourselves in the new user's desktop.
 
 Let's take a look at `Settings` from this perspective. In particular, let's enter the `Accounts` tab we previously visited with our administrator account.
-At the top of the window, we should already find something different: we see our newly created user name and the description `Local account` (Account locale in ITA), whereas, if we take a look at the same description from our administrator account perspective, we should also see the description `Administrator`.
+At the top of the window, we should already find something different: we see our newly created user name and the description `Local account` (Account locale), whereas, if we take a look at the same description from our administrator account perspective, we should also see the description `Administrator`.
 
 <table>
   <tr>
