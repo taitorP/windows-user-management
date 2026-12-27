@@ -57,7 +57,7 @@ First we enter the name of the new user in the `Who's going to use this PC?` (Ch
   title="New local account user name"
   width="600">
 
-Now we choose a password for the new user, entering it once in the `Make it secure` (Utilizzare una password sicura in ITA) space and then again just underneath.
+Now we choose a password for the new user, entering it once in the `Enter password` (Utilizzare una password sicura in ITA) space and then again just underneath.
 
 (A randomly generated password was used for this educational lab, the password is not included in this documentation for security reasons)
 
@@ -118,7 +118,7 @@ Let's login to the newly created account, first we need to sign out from our cur
 
 A window opens, let's click on `Sign out` (Disconnetti in ITA) to get to Windows's login screen.
 
-We should now see, in the bottom left corner, our current account and the newly created account. Let's click on the new account to reach the login screen. After entering our previously selected password, we should get our first access welcome. Getting past that, we find ourselves in the new user's desktop.
+We should now see, in the bottom left corner, our current account and the newly created account. Let's click on the new account to reach the login screen. After entering our previously selected password, we should get our first sign-in setup. Getting past that, we find ourselves in the new user's desktop.
 
 Let's take a look at `Settings` from this perspective. In particular, let's enter the `Accounts` tab we previously visited with our administrator account.
 At the top of the window, we should already find something different: we see our newly created user name and the description `Local account` (Account locale in ITA), whereas, if we take a look at the same description from our administrator account perspective, we should also see the description `Administrator`.
