@@ -21,6 +21,7 @@ The screenshots show the Italian version of Windows 11. English UI labels are pr
 - User: Mattia Frilli
 - Account Type: Standard User
 - Status: Completed
+- Documentation: [View ticket](tickets/001-create-local-user.md)
 
 ## Skills Practiced
 - Windows user account management
