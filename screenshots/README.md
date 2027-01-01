@@ -1,3 +1,3 @@
 # Screenshots
 
-Screenshots documenting the steps performed in Ticket #001.
+Screenshots documenting the steps performed in Tickets.
